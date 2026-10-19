@@ -1,41 +1,31 @@
-# ✨ Resonant Arcana — Wiki
+<p align="center"><img src="https://i.imgur.com/049lfA1.png" alt="Resonant Arcana" width="100%"></p>
 
-Welcome to the documentation for **Resonant Arcana**, an experimental **Iron's Spells 'n Spellbooks** add-on for **Minecraft 1.21.1 / NeoForge**.
+<p align="center"><a href="https://github.com/Mikaaah/Resonant-Arcana"><img src="https://github.com/Mikaaah/Resonant-Arcana/raw/refs/heads/main/docs/assets/logo.png" alt="Resonant Arcana logo" width="160"></a></p>
 
-**Current documented release: 0.17.0-alpha** · **10 wands · 137 core spells + 12 optional Bosses’Rise spells**.
+<h1 align="center">Resonant Arcana</h1>
 
-Find what you need:
+<p align="center"><a href="https://www.curseforge.com/minecraft/mc-mods/resonant-arcana">CurseForge</a> · <a href="https://github.com/Mikaaah/Resonant-Arcana/wiki">Wiki</a> · <a href="https://github.com/Mikaaah/Resonant-Arcana/issues">Report an issue</a> · <a href="https://github.com/Mikaaah/Resonant-Arcana/blob/main/CHANGELOG.md">Changelog</a></p>
 
-| I want to… | Start here |
+<p align="center"><img alt="Minecraft 1.21.1" src="https://img.shields.io/badge/Minecraft-1.21.1-568736?style=flat-square"> <img alt="NeoForge" src="https://img.shields.io/badge/Loader-NeoForge-d77828?style=flat-square"></p>
+
+**Version 0.30.0-alpha** · 163 core spells · 204 spells with both optional addons.
+
+An Iron’s Spells ’n Spellbooks addon built around nine schools, battlefield roles, legendary spellbooks and powerful rituals.
+
+| Start here | What you’ll find |
 | --- | --- |
-| Install the mod or upgrade from older builds | [Getting Started](https://github.com/Mikaaah/Resonant-Arcana/wiki/Getting-Started) |
-| See every wand and its individual spells | [Wand Index](https://github.com/Mikaaah/Resonant-Arcana/wiki/Wand-Index) |
-| Understand scroll upgrades, scaling and casting | [Spell Mechanics](https://github.com/Mikaaah/Resonant-Arcana/wiki/Spell-Mechanics) |
-| Find keybinds and commands | [Controls & Commands](https://github.com/Mikaaah/Resonant-Arcana/wiki/Controls-and-Commands) |
-| Configure a client or multiplayer server | [Configuration](https://github.com/Mikaaah/Resonant-Arcana/wiki/Configuration) |
-| Enable Bosses’Rise optional magic | [Bosses’Rise Compatibility](https://github.com/Mikaaah/Resonant-Arcana/wiki/Bosses-Rise-Compatibility) |
-| Check multiplayer behavior and mod interactions | [Multiplayer & Compatibility](https://github.com/Mikaaah/Resonant-Arcana/wiki/Multiplayer-and-Compatibility) |
-| Diagnose common problems | [Troubleshooting](https://github.com/Mikaaah/Resonant-Arcana/wiki/Troubleshooting) |
-| See release notes | [Changelog](https://github.com/Mikaaah/Resonant-Arcana/wiki/Changelog) |
-| Build or contribute | [Developers & Contributors](https://github.com/Mikaaah/Resonant-Arcana/wiki/Developers-and-Contributors) |
+| [Getting started](https://github.com/Mikaaah/Resonant-Arcana/wiki/Getting-Started) | Installation and your first spellbook |
+| [Equipment](https://github.com/Mikaaah/Resonant-Arcana/wiki/Equipment) | Book perks and the searchable debug wand |
+| [Spell catalogue](https://github.com/Mikaaah/Resonant-Arcana/wiki/Spell-Catalogue) | Every spell, rank and functional category |
+| [God-tier magic](https://github.com/Mikaaah/Resonant-Arcana/wiki/God) | Twenty ultimate rituals, including Thunder of the Heavens |
+| [Optional addons](https://github.com/Mikaaah/Resonant-Arcana/wiki/Optional-Addons) | Bosses’Rise and all six Alex’s Caves areas |
+| [Scroll recipes](https://github.com/Mikaaah/Resonant-Arcana/wiki/Scroll-Recipes) | Ingredients for all 50 attuned scrolls |
+| [Controls and commands](https://github.com/Mikaaah/Resonant-Arcana/wiki/Controls-and-Commands) | Normal casting and creative testing controls |
+| [Configuration](https://github.com/Mikaaah/Resonant-Arcana/wiki/Configuration) | Balance and client preferences |
+| [Troubleshooting](https://github.com/Mikaaah/Resonant-Arcana/wiki/Troubleshooting) | Common installation and casting problems |
+| [Changelog](https://github.com/Mikaaah/Resonant-Arcana/wiki/Changelog) | Release history |
 
-## The ten wands
+Both Bosses’Rise and Alex’s Caves are optional. Install their supported versions on both sides to enable their spells. Ordinary core magic remains available without either addon.
 
-- [Arcane Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Arcane-Wand)
-- [Blood Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Blood-Wand)
-- [Cinder Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Cinder-Wand)
-- [Dark Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Dark-Wand)
-- [Thunder Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Thunder-Wand)
-- [Rift Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Rift-Wand)
-- [Soul Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Soul-Wand)
-- [Venom Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Venom-Wand)
-- [Holy Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Holy-Wand)
-- [Frost Wand](https://github.com/Mikaaah/Resonant-Arcana/wiki/Frost-Wand)
 
-## Important upgrade notice
-
-**Version 0.13 changed the registry namespace to `resonant_arcana` without migrating old items or spells.** Read [Getting Started](https://github.com/Mikaaah/Resonant-Arcana/wiki/Getting-Started) before updating an older world.
-
-For bug reports, visit [GitHub Issues](https://github.com/Mikaaah/Resonant-Arcana/issues). Download and source code: [repository](https://github.com/Mikaaah/Resonant-Arcana). Refer to the [project status](https://github.com/Mikaaah/Mikaaah/blob/master/STATUS.md) for maturity notes.
-
-*This documentation is based on the repository's current README, configuration guide, spell reference and changelog. This is alpha software; in-game behavior still needs testing across modpacks.*
+[← Wiki home](https://github.com/Mikaaah/Resonant-Arcana/wiki/Home)
