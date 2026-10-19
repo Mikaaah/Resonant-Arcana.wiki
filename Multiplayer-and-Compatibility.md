@@ -1,30 +1,9 @@
-# Multiplayer & Compatibility
+# Multiplayer and compatibility
 
-## Multiplayer and compatibility
+Requires **Java 21**, **NeoForge 21.1.219–21.1.x**, and **Iron’s Spells ’n Spellbooks 1.21.1-3.16.3** with its dependencies, including Curios. Install the same addon version on both sides.
 
-Offensive spells respect server PvP, scoreboard friendly-fire rules and the caster’s own tameable pets. Healing affects the caster, pets and scoreboard teammates; by default it also affects other players when both players have no scoreboard team. Competitive servers can disable teamless healing.
+**Bosses’Rise 2.1.2** optionally adds seventeen boss arts using its installed entities, geometry, textures and sounds. Other versions leave that adapter disabled. No third-party boss assets are bundled. Visual adapters cannot run original boss attacks, persist in saves or drop loot.
 
-Spells require appropriate line of sight and leave terrain intact. Visual and simulation budgets prevent unbounded effect spawning. Wards, life drains, healing, stuns and restraints share recovery within their respective groups; changing items does not bypass those cooldowns.
+Offensive spells respect server PvP, scoreboard friendly-fire settings and owned pets. Healing uses visible eligible allies. Terrain is protected and spell tasks are bounded. Claim protection, FTB Teams and custom combat damage types need their own integration; no general compatibility with every combat mod is implied.
 
-Dedicated claim-protection, FTB Teams and Epic Fight integrations are not included. This is an **alpha**: automated server and native effect checks do not replace testing balance, animation, audio and GUI behaviour in your modpack.
-
-## Charge, release, impact
-
-Basic projectiles and movement stay responsive. Larger spells have readable windups and distinct releases: a marked meteor impact, a growing black hole, an advancing ice front, or a broad spatial orb formed from opposing energies. **Soul Cannon** keeps its two-second void charge, travelling echo blast, four-block firework cadence and large warden/crystal detonation.
-
-Effects use different shapes as well as school colours: sweeping crescents, orbiting blades, rising feathers, lantern totems, falling hail, frost spines, shadow petals and braided fusion trails. Charging effects use motes and flowing energy without camera-facing casting circles.
-
-Layered **Iron’s and vanilla sound events** provide preparation, release and impact cues. Personal impact feedback lets the caster hear distant hits; nearby players hear positional audio. No parent-mod audio files are bundled.
-
-**AAAParticles is optional and limited to 24 spell-circle effects.** Other visuals use vanilla, Iron’s or Bosses’Rise particles and entities. Bosses’Rise spells do not use AAAParticles.
-
-## Optional content
-
-- [Bosses’Rise Compatibility](https://github.com/Mikaaah/Resonant-Arcana/wiki/Bosses-Rise-Compatibility) — tested Bosses’Rise version and behavior.
-- [Configuration](https://github.com/Mikaaah/Resonant-Arcana/wiki/Configuration) — server-side damage, healing, PvP and particle budgets.
-
-## Compatibility reporting
-
-When reporting conflicts with Epic Fight, claim plugins or other systems, include mod versions, the specific spell, a minimal reproduction and relevant logs. **Do not assume native support for integrations not listed above.**
-
-[← Wiki Home](https://github.com/Mikaaah/Resonant-Arcana/wiki/Home)
+[← Wiki home](https://github.com/Mikaaah/Resonant-Arcana/wiki/Home)
